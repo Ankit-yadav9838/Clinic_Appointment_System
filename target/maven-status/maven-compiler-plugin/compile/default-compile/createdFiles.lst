@@ -1,0 +1,14 @@
+com\example\clinic\controller\AppointmentController.class
+com\example\clinic\repository\ClinicRepository.class
+com\example\clinic\dto\AppointmentRequest.class
+com\example\clinic\model\Doctor.class
+com\example\clinic\model\Appointment.class
+com\example\clinic\controller\DoctorController.class
+com\example\clinic\repository\DoctorRepository.class
+com\example\clinic\dto\PatientRequest.class
+com\example\clinic\service\ClinicService.class
+com\example\clinic\ClinicApp.class
+com\example\clinic\controller\PatientController.class
+com\example\clinic\dto\DoctorRequest.class
+com\example\clinic\DataLoader.class
+com\example\clinic\model\Patient.class

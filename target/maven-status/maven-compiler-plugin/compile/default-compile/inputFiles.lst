@@ -1,0 +1,14 @@
+C:\Users\hp\OneDrive\Desktop\ClinicAppointmentSystem\src\main\java\com\example\clinic\dto\AppointmentRequest.java
+C:\Users\hp\OneDrive\Desktop\ClinicAppointmentSystem\src\main\java\com\example\clinic\model\Appointment.java
+C:\Users\hp\OneDrive\Desktop\ClinicAppointmentSystem\src\main\java\com\example\clinic\dto\PatientRequest.java
+C:\Users\hp\OneDrive\Desktop\ClinicAppointmentSystem\src\main\java\com\example\clinic\model\Patient.java
+C:\Users\hp\OneDrive\Desktop\ClinicAppointmentSystem\src\main\java\com\example\clinic\dto\DoctorRequest.java
+C:\Users\hp\OneDrive\Desktop\ClinicAppointmentSystem\src\main\java\com\example\clinic\repository\DoctorRepository.java
+C:\Users\hp\OneDrive\Desktop\ClinicAppointmentSystem\src\main\java\com\example\clinic\ClinicApp.java
+C:\Users\hp\OneDrive\Desktop\ClinicAppointmentSystem\src\main\java\com\example\clinic\controller\AppointmentController.java
+C:\Users\hp\OneDrive\Desktop\ClinicAppointmentSystem\src\main\java\com\example\clinic\repository\ClinicRepository.java
+C:\Users\hp\OneDrive\Desktop\ClinicAppointmentSystem\src\main\java\com\example\clinic\controller\PatientController.java
+C:\Users\hp\OneDrive\Desktop\ClinicAppointmentSystem\src\main\java\com\example\clinic\service\ClinicService.java
+C:\Users\hp\OneDrive\Desktop\ClinicAppointmentSystem\src\main\java\com\example\clinic\controller\DoctorController.java
+C:\Users\hp\OneDrive\Desktop\ClinicAppointmentSystem\src\main\java\com\example\clinic\DataLoader.java
+C:\Users\hp\OneDrive\Desktop\ClinicAppointmentSystem\src\main\java\com\example\clinic\model\Doctor.java
